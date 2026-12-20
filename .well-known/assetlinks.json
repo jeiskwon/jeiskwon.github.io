@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jeiskwon.playzip",
+      "sha256_cert_fingerprints": [
+        "01:AE:91:F5:7A:8E:7F:DD:63:16:0C:BE:BE:51:68:9B:09:E5:8F:E5:3A:50:85:DC:B6:E0:6F:E3:A8:8B:F8:3E",
+        "69:0A:AB:CF:8E:AE:D1:9C:46:31:EF:9C:D5:80:C7:61:50:32:E2:6A:DE:EA:29:8C:AA:1F:BA:FB:B9:55:14:45",
+        "B1:AD:60:4B:69:FC:35:AD:5C:09:64:17:E3:AA:B0:BC:0E:01:F1:BC:FF:A7:19:9B:ED:F3:9C:13:2A:CB:E4:CC"
+      ]
+    }
+  }
+]
